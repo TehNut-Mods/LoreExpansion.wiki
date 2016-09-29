@@ -17,7 +17,7 @@ These are some standard serializers used in Lore Expansion noted down for refere
 
 ```
 {
-    "triggerId": RESOURCELOCATION,
+    "triggerId": [RESOURCELOCATION](https://github.com/TehNut/LoreExpansion/wiki/JSON-Serializers#resourcelocation),
     "target": { ... }
 }
 ```
@@ -56,7 +56,7 @@ Defines a position in the world.
 
 ```
 {
-    "id": RESOURCELOCATION,
+    "id": [RESOURCELOCATION](#resourcelocation),
     "amount"*: 1,
     "meta"*: 0,
     "nbt"*: ""
