@@ -1,5 +1,7 @@
-Test Sidebar
+### Navigation
 
-* Entry 1
-* Entry 2
-  * Sub Entry 1
+* [**Home**](https://github.com/TehNut/LoreExpansion/wiki)
+* [**Lore Specification**](https://github.com/TehNut/LoreExpansion/wiki/Lore-Specification)
+  * [**Serializers**](https://github.com/TehNut/LoreExpansion/wiki/JSON-Serializers)
+  * [**Lore Triggers**](https://github.com/TehNut/LoreExpansion/wiki/Lore-Triggers)
+* [**Commands**](https://github.com/TehNut/LoreExpansion/wiki/Commands)
