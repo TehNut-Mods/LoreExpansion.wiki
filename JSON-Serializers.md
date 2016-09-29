@@ -26,7 +26,12 @@ These are some standard serializers used in Lore Expansion noted down for refere
 }
 ```
 
-Both `autoplay` and `audio` are optional. `audio` is the name of a `.ogg` file in `../config/loreexpansion/lore/audio/` (A value of `foobar` would play `foobar.ogg`)
+| Field      | Description                                                                                                                                                                                                    |
+|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `title`    | Title of this Lore. Displayed at the top of the right page when selected and in the hovering tooltip on the left page. **Required**                                                                            |
+| `body`     | Body text of this Lore. Displayed on the right page when selected. **Required**                                                                                                                                |
+| `audio`    | Name of the audio file to play. Audio files are loaded from `../config/loreexpansion/lore/audio/` and must be of the `.ogg` format. A value of  `example` will play `example.ogg`. **Optional** - Default `""` |
+| `autoplay` | If an audio value is set, this will cause it to play as soon as the Player receives the Lore. **Optional** - Default `false`.                                                                                  |
 
 ***
 
@@ -45,14 +50,15 @@ Both `autoplay` and `audio` are optional. `audio` is the name of a `.ogg` file i
 
 ```
 {
-    "triggerId": RESOURCELOCATION,
+    "triggerId": ResourceLocation,
     "target": { ... }
 }
 ```
 
-[`RESOURCELOCATION`](#resourcelocation)
-
-The `target` field changes based on the `triggerId`. See the Lore Triggers section for more information.
+| Field       | Description                                                                                        |
+|-------------|----------------------------------------------------------------------------------------------------|
+| `triggerId` | See the [ResourceLocation serializer](https://github.com/TehNut/LoreExpansion/wiki/JSON-Serializers#resourcelocation). **Required**                                                  |
+| `target`   | Changes based on the `triggerId`. See the [Lore Triggers](https://github.com/TehNut/LoreExpansion/wiki/Lore-Triggers) section for more information. **Required** |
 
 ***
 
@@ -78,23 +84,23 @@ To find the string to use for `id`, use tab completion on the `/achievement` com
 }
 ```
 
-Defines a position in the world.
-
 ***
 
 ### ItemStack
 
 ```
 {
-    "id": RESOURCELOCATION,
-    "amount"*: 1,
-    "meta"*: 0,
-    "nbt"*: ""
+    "id": ResourceLocation,
+    "amount": 1,
+    "meta": 0,
+    "nbt": ""
 }
 ```
 
-[`RESOURCELOCATION`](#resourcelocation)
-
-The fields marked with a `*` are optional and have their defaults listed.
-
-The `nbt` field uses the [Vanilla Minecraft NBT String](http://minecraft.gamepedia.com/Tutorials/Command_NBT_tags) format. It is essentially one large String of JSON.
+| Field    | Description                                                                                                                                                                                                         |
+|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `id`     | See the [ResourceLocation serializer](https://github.com/TehNut/LoreExpansion/wiki/JSON-Serializers#resourcelocation). **Required**                                                                                                                                                                
+|
+| `amount` | The amount of this item. **Optional** - Default `1`                                                                                                                                                                 |
+| `meta`   | The damage value of this item. **Optional** - Default `0`                                                                                                                                                           |
+| `nbt`    | An NBT Tag to set for this item. Uses the [Vanilla Minecraft NBT String](http://minecraft.gamepedia.com/Tutorials/Command_NBT_tags) format. It is essentially one large String of JSON. **Optional** - Default `""` |
