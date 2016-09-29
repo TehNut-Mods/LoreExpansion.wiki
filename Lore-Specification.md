@@ -1,6 +1,6 @@
 ### Lore Specification
 
-The primary format of a Lore entry.
+The primary format of a Lore entry. A full example can be found [here](https://gist.github.com/TehNut/b85c1ca49be3f202ea81c71be6efda6b).
 
 ```
 {
