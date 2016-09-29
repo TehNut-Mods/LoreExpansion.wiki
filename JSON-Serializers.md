@@ -17,10 +17,12 @@ These are some standard serializers used in Lore Expansion noted down for refere
 
 ```
 {
-    "triggerId": [RESOURCELOCATION](https://github.com/TehNut/LoreExpansion/wiki/JSON-Serializers#resourcelocation),
+    "triggerId": RESOURCELOCATION,
     "target": { ... }
 }
 ```
+
+[`RESOURCELOCATION`](#resourcelocation)
 
 The `target` field changes based on the `triggerId`. See the Lore Triggers section for more information.
 
@@ -56,12 +58,14 @@ Defines a position in the world.
 
 ```
 {
-    "id": [RESOURCELOCATION](#resourcelocation),
+    "id": RESOURCELOCATION,
     "amount"*: 1,
     "meta"*: 0,
     "nbt"*: ""
 }
 ```
+
+[`RESOURCELOCATION`](#resourcelocation)
 
 The fields marked with a `*` are optional and have their defaults listed.
 
