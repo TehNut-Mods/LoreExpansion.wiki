@@ -4,6 +4,32 @@ These are some standard serializers used in Lore Expansion noted down for refere
 
 ***
 
+### LoreKey
+
+```
+{
+    "id": "foo",
+    "category": "bar"
+}
+```
+
+***
+
+### Content
+
+```
+{
+    "title": "foobar",
+    "body": "My foobar brings all the boys to the yard.",
+    "audio": "",
+    "autoplay": false
+}
+```
+
+Both `autoplay` and `audio` are optional. `audio` is the name of a `.ogg` file in `../config/loreexpansion/lore/audio/` (A value of `foobar` would play `foobar.ogg`)
+
+***
+
 ### ResourceLocation
 
 ```
