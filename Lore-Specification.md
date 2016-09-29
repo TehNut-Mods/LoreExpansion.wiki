@@ -4,15 +4,15 @@ The primary format of a Lore entry.
 
 ```
 {
-    "key": LOREKEY
-    "content": CONTENT
+    "key": LoreKey
+    "content": Content
     "sortingIndex": 1,
     "autoAdd": true,
     "defaultLore": false
     "requirements": [
-        LOREKEY...
+        LoreKey...
     ],
-    "trigger": TRIGGERDATA
+    "trigger": TriggerData
 }
 ```
 
