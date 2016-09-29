@@ -4,6 +4,8 @@ Lore Triggers are a way to trigger the obtaining of Lore for a player by meeting
 
 In your Lore JSON, these are inserted in place of the `{ ... }` listed [here](https://github.com/TehNut/LoreExpansion/wiki/JSON-Serializers#triggerdata).
 
+***
+
 ### Achievement Trigger
 
 This trigger is fired when a Player has obtained the listed achievement.
