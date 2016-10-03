@@ -62,6 +62,22 @@ These are some standard serializers used in Lore Expansion noted down for refere
 
 ***
 
+### ActionData
+
+```
+{
+    "actionId": ResourceLocation,
+    "data": { ... }
+}
+```
+
+| Field       | Description                                                                                        |
+|-------------|----------------------------------------------------------------------------------------------------|
+| `actionId` | See the [ResourceLocation serializer](https://github.com/TehNut/LoreExpansion/wiki/JSON-Serializers#resourcelocation). **Required**                                                  |
+| `data`   | Changes based on the `actionId`. See the [Lore Actions](https://github.com/TehNut/LoreExpansion/wiki/Lore-Actions) section for more information. **Required** |
+
+***
+
 ### Achievement
 
 ```
