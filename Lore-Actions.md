@@ -51,13 +51,11 @@ Example:
         "path": "reward_item"
     },
     "data": { 
-        {
-            "id": {
-                "domain": "minecraft",
-                "path": "diamond"
-            },
-            "amount": 4
+        "id": {
+            "domain": "minecraft",
+            "path": "diamond"
         },
+        "amount": 4
     }
 }
 ```
