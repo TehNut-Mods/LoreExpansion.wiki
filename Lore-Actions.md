@@ -50,12 +50,16 @@ Example:
         "domain": "loreexpansion",
         "path": "reward_item"
     },
-    "data": { 
-        "id": {
-            "domain": "minecraft",
-            "path": "diamond"
-        },
-        "amount": 4
+    "data": {
+        "rewards": [
+            {
+                "id": {
+                    "domain": "minecraft",
+                    "path": "diamond"
+                },
+                "amount": 4
+            }
+        ]
     }
 }
 ```
