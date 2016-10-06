@@ -30,8 +30,8 @@ These are some standard serializers used in Lore Expansion noted down for refere
 
 | Field      | Description                                                                                                                                                                                                    |
 |------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `title`    | Title of this Lore. Displayed at the top of the right page when selected and in the hovering tooltip on the left page. **Required**                                                                            |
-| `body`     | Body text of this Lore. Displayed on the right page when selected. **Required**                                                                                                                                |
+| `title`    | Title of this Lore. Displayed at the top of the right page when selected and in the hovering tooltip on the left page. Can be a language key. Will be localized when drawn. **Required**                       |
+| `body`     | Body text of this Lore. Displayed on the right page when selected. Can be a language key. Will be localized when drawn. **Required**                                                                           |
 | `audio`    | Name of the audio file to play. Audio files are loaded from `../config/loreexpansion/lore/audio/` and must be of the `.ogg` format. A value of  `example` will play `example.ogg`. **Optional** - Default `""` |
 | `autoplay` | If an audio value is set, this will cause it to play as soon as the Player receives the Lore. **Optional** - Default `false`.                                                                                  |
 
