@@ -13,6 +13,8 @@ These are some standard serializers used in Lore Expansion noted down for refere
 }
 ```
 
+**Category can be a language key. It will be localized whenever drawn.**
+
 ***
 
 ### Content
